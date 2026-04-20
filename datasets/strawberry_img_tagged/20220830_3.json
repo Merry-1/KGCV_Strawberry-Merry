@@ -1,0 +1,26 @@
+{
+  "version": "5.1.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "overripe, 21.14, 22.54, 0.8",
+      "points": [
+        [
+          2071.7368421052633,
+          1800.7368421052633
+        ],
+        [
+          3219.1052631578946,
+          3032.315789473684
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    }
+  ],
+  "imagePath": "20220830_3.jpg",
+  "imageData": null,
+  "imageHeight": 4000,
+  "imageWidth": 6000
+}

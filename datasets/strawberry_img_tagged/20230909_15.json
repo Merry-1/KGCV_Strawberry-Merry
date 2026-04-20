@@ -1,0 +1,26 @@
+{
+  "version": "5.1.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "flower, -1, -1, 0.5",
+      "points": [
+        [
+          1004.0000000000001,
+          2127.5510204081634
+        ],
+        [
+          1734.6122448979595,
+          2935.714285714286
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    }
+  ],
+  "imagePath": "20230909_15.jpg",
+  "imageData": null,
+  "imageHeight": 4000,
+  "imageWidth": 3008
+}

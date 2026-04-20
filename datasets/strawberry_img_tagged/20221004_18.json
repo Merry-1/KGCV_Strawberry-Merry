@@ -1,0 +1,26 @@
+{
+  "version": "5.1.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "overripe, 17.08, 25.99, 0.5",
+      "points": [
+        [
+          2192.1052631578946,
+          1421.0526315789473
+        ],
+        [
+          3365.7894736842104,
+          2478.9473684210525
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    }
+  ],
+  "imagePath": "20221004_18.jpg",
+  "imageData": null,
+  "imageHeight": 4000,
+  "imageWidth": 6000
+}

@@ -1,0 +1,26 @@
+{
+  "version": "5.1.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "overripe, 21.55, -1, 0.5",
+      "points": [
+        [
+          772.2173913043478,
+          1992.173913043478
+        ],
+        [
+          1341.782608695652,
+          2631.304347826087
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    }
+  ],
+  "imagePath": "20220805_13.jpg",
+  "imageData": null,
+  "imageHeight": 4000,
+  "imageWidth": 3008
+}

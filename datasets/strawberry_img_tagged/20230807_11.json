@@ -1,0 +1,26 @@
+{
+  "version": "5.1.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "green, 14.63, 18.75, 0.2",
+      "points": [
+        [
+          1887.6551724137933,
+          1204.4137931034484
+        ],
+        [
+          2580.7586206896553,
+          1804.4137931034484
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    }
+  ],
+  "imagePath": "20230807_11.jpg",
+  "imageData": null,
+  "imageHeight": 3072,
+  "imageWidth": 4096
+}

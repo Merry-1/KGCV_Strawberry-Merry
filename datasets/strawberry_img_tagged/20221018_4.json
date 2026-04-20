@@ -1,0 +1,26 @@
+{
+  "version": "5.1.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "turning red, 12.3, 14.86, 0.1",
+      "points": [
+        [
+          884.4347826086956,
+          1747.8260869565217
+        ],
+        [
+          1288.7826086956525,
+          2173.9130434782605
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    }
+  ],
+  "imagePath": "20221018_4.jpg",
+  "imageData": null,
+  "imageHeight": 4000,
+  "imageWidth": 3008
+}

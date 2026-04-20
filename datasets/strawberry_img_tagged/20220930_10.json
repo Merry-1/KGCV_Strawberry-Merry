@@ -1,0 +1,26 @@
+{
+  "version": "5.1.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "white, 14.39, 15.31, 0.5",
+      "points": [
+        [
+          2407.894736842105,
+          1700.0000000000002
+        ],
+        [
+          3613.157894736842,
+          2736.8421052631575
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    }
+  ],
+  "imagePath": "20220930_10.jpg",
+  "imageData": null,
+  "imageHeight": 4000,
+  "imageWidth": 6000
+}

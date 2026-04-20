@@ -1,0 +1,26 @@
+{
+  "version": "5.1.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "red, 22.29, 26.61, 0.9",
+      "points": [
+        [
+          1708.578947368421,
+          1579.6842105263158
+        ],
+        [
+          3040.157894736842,
+          2995.4736842105262
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    }
+  ],
+  "imagePath": "20220830_4.jpg",
+  "imageData": null,
+  "imageHeight": 4000,
+  "imageWidth": 6000
+}

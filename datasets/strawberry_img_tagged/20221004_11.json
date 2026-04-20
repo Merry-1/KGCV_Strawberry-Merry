@@ -1,0 +1,58 @@
+{
+  "version": "5.1.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "white, 11.28, 20.08, 0.8",
+      "points": [
+        [
+          1750.0,
+          1610.5263157894735
+        ],
+        [
+          2697.3684210526317,
+          2847.368421052631
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "green, -1, -1, 0.1",
+      "points": [
+        [
+          3141.025641025641,
+          2396.1538461538457
+        ],
+        [
+          3756.4102564102564,
+          3006.4102564102564
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "flower, -1, -1, 0.9",
+      "points": [
+        [
+          3253.846153846154,
+          542.3076923076923
+        ],
+        [
+          3769.230769230769,
+          1165.3846153846152
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    }
+  ],
+  "imagePath": "20221004_11.jpg",
+  "imageData": null,
+  "imageHeight": 4000,
+  "imageWidth": 6000
+}

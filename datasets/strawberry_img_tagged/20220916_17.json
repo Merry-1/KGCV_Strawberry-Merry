@@ -1,0 +1,90 @@
+{
+  "version": "5.1.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "green, 8.69, 12.46, 0.2",
+      "points": [
+        [
+          2328.9473684210525,
+          1136.842105263158
+        ],
+        [
+          3081.578947368421,
+          1752.6315789473686
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "overripe, -1, -1, 0.5",
+      "points": [
+        [
+          515.3846153846154,
+          3160.25641025641
+        ],
+        [
+          0.0,
+          2479.3813220418724
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "white, -1, -1, 0.5",
+      "points": [
+        [
+          569.2307692307692,
+          3214.102564102564
+        ],
+        [
+          1433.6114897760474,
+          3999.0
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "white, -1, -1, 0.5",
+      "points": [
+        [
+          1361.5384615384614,
+          3429.487179487179
+        ],
+        [
+          2189.1117788461543,
+          3999.0
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "green, -1, -1, 0.7",
+      "points": [
+        [
+          4705.128205128205,
+          2824.358974358974
+        ],
+        [
+          5584.615384615385,
+          3796.1538461538457
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    }
+  ],
+  "imagePath": "20220916_17.jpg",
+  "imageData": null,
+  "imageHeight": 4000,
+  "imageWidth": 6000
+}

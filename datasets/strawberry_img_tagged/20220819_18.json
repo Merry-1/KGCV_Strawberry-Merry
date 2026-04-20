@@ -1,0 +1,26 @@
+{
+  "version": "5.1.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "green, 10.7, 16.43, 0.5",
+      "points": [
+        [
+          992.7894736842105,
+          1379.6842105263158
+        ],
+        [
+          2098.0526315789475,
+          2342.842105263158
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    }
+  ],
+  "imagePath": "20220819_18.jpg",
+  "imageData": null,
+  "imageHeight": 4000,
+  "imageWidth": 6000
+}

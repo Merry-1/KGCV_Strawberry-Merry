@@ -1,0 +1,26 @@
+{
+  "version": "5.1.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "small g, 7.49, 7.98, 0.3",
+      "points": [
+        [
+          1197.4782608695655,
+          1813.0434782608695
+        ],
+        [
+          1749.6521739130435,
+          2308.6956521739125
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    }
+  ],
+  "imagePath": "20220923_3.jpg",
+  "imageData": null,
+  "imageHeight": 4000,
+  "imageWidth": 3008
+}

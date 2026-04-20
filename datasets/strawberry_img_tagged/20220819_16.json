@@ -1,0 +1,26 @@
+{
+  "version": "5.1.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "red, 16.33, 18.02, 0.8",
+      "points": [
+        [
+          1819.1052631578948,
+          1890.2105263157896
+        ],
+        [
+          2734.8947368421054,
+          3011.2631578947367
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    }
+  ],
+  "imagePath": "20220819_16.jpg",
+  "imageData": null,
+  "imageHeight": 4000,
+  "imageWidth": 6000
+}

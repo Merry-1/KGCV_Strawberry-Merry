@@ -1,0 +1,26 @@
+{
+  "version": "5.1.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "green, 18.23, 25.58, 0.6",
+      "points": [
+        [
+          888.204081632653,
+          1850.3469387755101
+        ],
+        [
+          1410.6530612244896,
+          2489.122448979592
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    }
+  ],
+  "imagePath": "20230804_15.jpg",
+  "imageData": null,
+  "imageHeight": 4000,
+  "imageWidth": 3008
+}

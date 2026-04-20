@@ -1,0 +1,42 @@
+{
+  "version": "5.1.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "flower, -1, -1, 0.7",
+      "points": [
+        [
+          1600.5833333333335,
+          3676.125
+        ],
+        [
+          2465.1666666666665,
+          4094.875
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "small g, 7.42, 9.96, 0.1",
+      "points": [
+        [
+          898.5000000000001,
+          2051.125
+        ],
+        [
+          1463.0833333333335,
+          2549.041666666667
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    }
+  ],
+  "imagePath": "20230905_19.jpg",
+  "imageData": null,
+  "imageHeight": 4096,
+  "imageWidth": 3072
+}

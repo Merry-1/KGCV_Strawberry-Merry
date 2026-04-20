@@ -1,0 +1,26 @@
+{
+  "version": "5.1.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "turning red, 23.22, 29.47, 0.2",
+      "points": [
+        [
+          851.448275862069,
+          1133.4137931034481
+        ],
+        [
+          1920.4137931034481,
+          1904.1034482758619
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    }
+  ],
+  "imagePath": "20230928_17.jpg",
+  "imageData": null,
+  "imageHeight": 3072,
+  "imageWidth": 4096
+}
